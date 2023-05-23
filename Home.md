@@ -1,5 +1,16 @@
-Welcome to the numerical-method-visualizer wiki!
+**유용한 자료입니다**  
 
-**PR 만드는 법**
-https://docs.google.com/document/d/14jhONeJAKqX62bp1xEUsrKOoiixm2z6RZ494ZmT_e_8/edit?usp=sharing
+Jest 모듈 모킹  
+https://www.daleseo.com/jest-mock-modules/  
 
+Jest-When  
+https://www.npmjs.com/package/jest-when  
+
+Naming your unit tests: Given/When/Then  
+https://markus.oberlehner.net/blog/naming-your-unit-tests-it-should-vs-given-when-then/  
+
+React-Testing-Library Documentation  
+https://testing-library.com/docs/    
+
+React-Testing-Library User-Events  
+https://testing-library.com/docs/ecosystem-user-event/#selectoptionselement-values-options  
