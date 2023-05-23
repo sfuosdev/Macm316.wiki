@@ -1,4 +1,4 @@
-**유용한 자료입니다**  
+**Resources**  
 
 Jest 모듈 모킹  
 https://www.daleseo.com/jest-mock-modules/  
