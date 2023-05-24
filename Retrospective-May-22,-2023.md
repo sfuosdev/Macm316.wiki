@@ -1,12 +1,13 @@
 |Team|
 |--|
 |[@jiin-kim109](https://github.com/jiin-kim109)|
-|[](https://github.com/chaiwonyoun)|
-|[](https://github.com/iainchun)|
-|[](https://github.com/jieonL)|
-|[](https://github.com/SHKim331)|
-|[](https://github.com/shp2018)|
-|[](https://github.com/TommyTroll123)|
+|[@pisache](https://github.com/pisache)|
+|[@darshea](https://github.com/darshea)|
+|[@shp2018](https://github.com/shp2018)|
+|[@NickC0123](https://github.com/NickC0123)|
+|[@TommyTroll123](https://github.com/TommyTroll123)|
+|[@heyj0jo](https://github.com/heyj0jo)|
+|[@iainchun](https://github.com/iainchun)|
 
 
 ***
@@ -14,7 +15,7 @@
 
 |Demo||
 |--|--|
-|[@jiin-kim109](https://github.com/jiin-kim109)|project setup|
+|[]||
 
 
 ***
