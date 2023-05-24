@@ -23,10 +23,10 @@
 
 |Name|What went well|What could've done better|
 |--|--|--|
-|[@jiin-kim109]||
-|[@pisache]||
-|[@darshea]||
-|[@shp2018]||
+|Jiin Kim|||
+|Hojun Lee|||
+|Sanghyun Park|||
+|DabinKim||
 |[@NickC0123]||
 |[@TommyTroll123]||
 |[@heyj0jo]||
