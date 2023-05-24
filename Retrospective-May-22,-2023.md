@@ -26,11 +26,11 @@
 |Jiin Kim|||
 |Hojun Lee|||
 |Sanghyun Park|||
-|DabinKim||
-|[@NickC0123]||
-|[@TommyTroll123]||
-|[@heyj0jo]||
-|[@iainchun]||
+|DabinKim|||
+|Nicholas Cho|||
+|Tommy Oh||||
+|Kathy Cho|||
+|Iain Chun|||
 
 
 ***
@@ -46,5 +46,5 @@
 ### Iteration Checklist
 
 + [X] Use Discord for PR, Q&A, Communication
-+ [X] Create Pull Requests for assigned tasks by the end of the iteration
++ [ ] Create Pull Requests for assigned tasks by the end of the iteration
 + [ ] At least one UT/Integration test should cover each module/function
