@@ -15,7 +15,7 @@
 
 |Demo||
 |--|--|
-|[]||
+|[]()||
 
 
 ***
@@ -24,13 +24,13 @@
 |Name|What went well|What could've done better|
 |--|--|--|
 |[@jiin-kim109]||
-|[HoJun Lee](https://github.com/orgs/sfu-software-engineering-club/people/pisache)||
-@darshea	[Danbi Kim](https://github.com/orgs/sfu-software-engineering-club/people/darshea) darshea
-	@shp2018	[Sanghyun Park](https://github.com/orgs/sfu-software-engineering-club/people/shp2018) shp2018
-	@NickC0123	[Nicholas Cho](https://github.com/orgs/sfu-software-engineering-club/people/NickC0123) NickC0123
-	@TommyTroll123	[Tommy Oh](https://github.com/orgs/sfu-software-engineering-club/people/TommyTroll123) TommyTroll123
-	@iainchun	[Iain Chun](https://github.com/orgs/sfu-software-engineering-club/people/iainchun) iainchun
-	@heyj0jo	[Kathy Cho](https://github.com/orgs/sfu-software-engineering-club/people/heyj0jo) heyj0jo
+|[@pisache]||
+|[@darshea]||
+|[@shp2018]||
+|[@NickC0123]||
+|[@TommyTroll123]||
+|[@heyj0jo]||
+|[@iainchun]||
 
 
 ***
