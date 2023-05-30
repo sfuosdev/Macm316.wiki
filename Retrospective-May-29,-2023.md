@@ -23,14 +23,14 @@
 
 |Name|What went well|What could've done better|
 |--|--|--|
-|Jiin Kim|||
-|Hojun Lee|||
-|Sanghyun Park|||
-|DabinKim|||
+|Jiin Kim|환경설정이 잘 됨||
+|Hojun Lee|midpoint 함수 lib에 추가||
+|Sanghyun Park|text input field 추가 됨|rtl이 처음이었지만 잘 되었다|
+|Danbi Kim|number only field 작업중|환경이 처음|
 |Nicholas Cho|||
-|Tommy Oh||||
-|Kathy Cho|||
-|Iain Chun|||
+|Tommy Oh||math.js feature 확인||
+|Kathy Cho|trapezoidal 계산 함수 작업중 |git이 익숙하지 않았음|
+|Iain Chun|graph component 추가|노력은 부족했지만 재능!|
 
 
 ***
@@ -46,5 +46,5 @@
 ### Iteration Checklist
 
 + [X] Use Discord for PR, Q&A, Communication
-+ [ ] Create Pull Requests for assigned tasks by the end of the iteration
-+ [ ] At least one UT/Integration test should cover each module/function
++ [X] Create Pull Requests for assigned tasks by the end of the iteration
++ [X] At least one UT/Integration test should cover each module/function
