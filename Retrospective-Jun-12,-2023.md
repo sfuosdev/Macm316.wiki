@@ -23,11 +23,11 @@
 
 |Name|What went well|What could've done better|
 |--|--|--|
-|Jiin Kim|||
-|Hojun Lee|||
+|Jiin Kim|menu layout 컴포넌트를 추가했습니다||
+|Hojun Lee|lagrange poly differentiation lib 추가|MACM 316 배경지식|
 |Sanghyun Park|||
 |Danbi Kim|||
-|Nicholas Cho|||
+|Nicholas Cho||React 개념|
 |Tommy Oh||||
 |Kathy Cho|||
 |Iain Chun|||
@@ -37,7 +37,7 @@
 
 
 |What needs improvement?||
-|--|--|
+|Hojun lee|PR을 올리면 DM에 notice 해주는게 좋을 것 같다|
 
 
 ***
