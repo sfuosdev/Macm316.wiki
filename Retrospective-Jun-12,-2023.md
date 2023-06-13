@@ -24,7 +24,7 @@
 |Name|What went well|What could've done better|
 |--|--|--|
 |Jiin Kim|menu layout 컴포넌트를 추가했습니다||
-|Hojun Lee|lagrange poly differentiation lib 추가|MACM 316 배경지식|
+|Hojun Lee|**Organization 로고 추가**, lagrange poly differentiation lib 추가|MACM 316 배경지식|
 |Sanghyun Park|||
 |Danbi Kim|||
 |Nicholas Cho||React 개념|
