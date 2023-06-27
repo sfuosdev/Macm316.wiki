@@ -23,14 +23,14 @@
 
 |Name|What went well|What could've done better|
 |--|--|--|
-|Jiin Kim|||
-|Hojun Lee|||
-|Sanghyun Park|||
-|Danbi Kim|||
+|Jiin Kim|estimation, form sample code||
+|Hojun Lee|estimation component, mathjax||
+|Sanghyun Park|ThemeProvider||
+|Danbi Kim|Graph Context 추가|||
 |Nicholas Cho|||
-|Tommy Oh||||
-|Kathy Cho|||
-|Iain Chun|||
+|Tommy Oh||Trapezoidal form component 작업중||
+|Kathy Cho|Trapezoidal Graph component 작업중||
+|Iain Chun|Calculator component 작업 예정||
 
 
 ***
@@ -46,5 +46,5 @@
 ### Iteration Checklist
 
 + [X] Use Discord for PR, Q&A, Communication
-+ [ ] Create Pull Requests for assigned tasks by the end of the iteration
-+ [ ] At least one UT/Integration test should cover each module/function
++ [X] Create Pull Requests for assigned tasks by the end of the iteration
++ [X] At least one UT/Integration test should cover each module/function
