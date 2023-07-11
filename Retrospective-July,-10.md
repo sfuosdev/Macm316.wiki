@@ -23,14 +23,14 @@
 
 |Name|What went well|What could've done better|
 |--|--|--|
-|Jiin Kim|||
-|Hojun Lee|||
-|Sanghyun Park|||
-|Danbi Kim||||
+|Jiin Kim||hosting을 못했다|
+|Hojun Lee|lagrange polynomial form 작업중||
+|Sanghyun Park|Graph Legend 컴포넌트 작업함||
+|Danbi Kim|||
 |Nicholas Cho|||
-|Tommy Oh||||
+|Tommy Oh|Trapezoidal Form 작업함 Trapezoidal Graph 작업 예정|function-plot 공부중|
 |Kathy Cho|||
-|Iain Chun|||
+|Iain Chun|Simpson Form 작업함||
 
 
 ***
@@ -46,5 +46,5 @@
 ### Iteration Checklist
 
 + [X] Use Discord for PR, Q&A, Communication
-+ [] Create Pull Requests for assigned tasks by the end of the iteration
-+ [] At least one UT/Integration test should cover each module/function
++ [X] Create Pull Requests for assigned tasks by the end of the iteration
++ [X] At least one UT/Integration test should cover each module/function
