@@ -1,0 +1,50 @@
+|Team|
+|--|
+|[@jiin-kim109](https://github.com/jiin-kim109)|
+|[@pisache](https://github.com/pisache)|
+|[@darshea](https://github.com/darshea)|
+|[@shp2018](https://github.com/shp2018)|
+|[@NickC0123](https://github.com/NickC0123)|
+|[@TommyTroll123](https://github.com/TommyTroll123)|
+|[@heyj0jo](https://github.com/heyj0jo)|
+|[@iainchun](https://github.com/iainchun)|
+
+
+***
+
+
+|Demo||
+|--|--|
+|[]()||
+
+
+***
+
+
+|Name|What went well|What could've done better|
+|--|--|--|
+|Jiin Kim|||
+|Hojun Lee|||
+|Sanghyun Park|||
+|Danbi Kim|||
+|Nicholas Cho|||
+|Tommy Oh|||
+|Kathy Cho|||
+|Iain Chun|||
+
+
+***
+
+
+|What needs improvement?||
+|||
+
+
+***
+
+
+### Iteration Checklist
+
++ [X] Use Discord for PR, Q&A, Communication
++ [] Create Pull Requests for assigned tasks by the end of the iteration
++ [] At least one UT/Integration test should cover each module/function
