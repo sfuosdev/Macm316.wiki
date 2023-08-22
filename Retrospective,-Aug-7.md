@@ -23,14 +23,14 @@
 
 |Name|What went well|What could've done better|
 |--|--|--|
-|Jiin Kim||작업에 시간을 충분히 사용하지 못함|
-|Hojun Lee|simpson, lagrange polynomial 리턴하는 함수 추가||
-|Sanghyun Park|sidebar 크기 조절 기능 작업중||
+|Jiin Kim||didn't have much time for programming in this iteration|
+|Hojun Lee|Added simpson, lagrange polynomial calculator||
+|Sanghyun Park|Added sidebar sizing component||
 |Danbi Kim|||
 |Nicholas Cho|||
 |Tommy Oh|||
-|Kathy Cho|Simpson 그래프 작업중||
-|Iain Chun|Lagrange estimation 추가||
+|Kathy Cho|working on Simpson graph component||
+|Iain Chun|Added Lagrange estimation component||
 
 
 ***
