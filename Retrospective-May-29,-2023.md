@@ -4,7 +4,6 @@
 |[@pisache](https://github.com/pisache)|
 |[@darshea](https://github.com/darshea)|
 |[@shp2018](https://github.com/shp2018)|
-|[@NickC0123](https://github.com/NickC0123)|
 |[@TommyTroll123](https://github.com/TommyTroll123)|
 |[@heyj0jo](https://github.com/heyj0jo)|
 |[@iainchun](https://github.com/iainchun)|
@@ -27,7 +26,6 @@
 |Hojun Lee|Added midpoint diff calculator to lib folder||
 |Sanghyun Park|Added text input field component|first experience with React Testing Library|
 |Danbi Kim|working on NumberInputField component|first experience with React environment|
-|Nicholas Cho|||
 |Tommy Oh||studying math.js documentation||
 |Kathy Cho|working on trapezoidal calculator|not familiar with Git yet|
 |Iain Chun|Added graph component||
