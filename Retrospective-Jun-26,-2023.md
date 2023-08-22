@@ -23,14 +23,14 @@
 
 |Name|What went well|What could've done better|
 |--|--|--|
-|Jiin Kim|estimation, form sample code||
-|Hojun Lee|estimation component, mathjax||
-|Sanghyun Park|ThemeProvider||
-|Danbi Kim|Graph Context 추가|||
+|Jiin Kim|Added example code for form and estimation components to connect with Graph Context||
+|Hojun Lee|Modified estimation base component using Mathjax||
+|Sanghyun Park|Added styled-component ThemeProvider||
+|Danbi Kim|Added Graph Context|||
 |Nicholas Cho|||
-|Tommy Oh||Trapezoidal form component 작업중||
-|Kathy Cho|Trapezoidal Graph component 작업중||
-|Iain Chun|Calculator component 작업 예정||
+|Tommy Oh||working on Trapezoidal form component||
+|Kathy Cho|working on Trapezoidal Graph component||
+|Iain Chun|||
 
 
 ***
