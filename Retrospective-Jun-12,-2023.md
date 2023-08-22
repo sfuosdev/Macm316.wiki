@@ -27,7 +27,6 @@
 |Hojun Lee|We now have github organization logo! Added lagrange poly differentiation calculator to lib folder|Need to study math equeations  from MACM 316|
 |Sanghyun Park|||
 |Danbi Kim|||
-|Nicholas Cho||Need to study React Context API|
 |Tommy Oh||||
 |Kathy Cho|||
 |Iain Chun|||
