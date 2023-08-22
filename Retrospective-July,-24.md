@@ -27,7 +27,6 @@
 |Hojun Lee|Fixed a bug that Number Only Field was not able to recognize floating number|graph context had to be provided to finish up graph components but it wasn't|
 |Sanghyun Park|Added simpson integration estimation component|wrong name on Simpson rule components (Simpson 3/8 -> Simpson 1/3)|
 |Danbi Kim|||
-|Nicholas Cho|||
 |Tommy Oh|working on middle point estimation component, working on test code for Lagrange graph component|prettier configuration has an issue|
 |Kathy Cho|Added middle point diff graph component, working on simpson graph component|middle point graph component from the previous iteration has a misleading representation.|
 |Iain Chun|working on lagrange estimation component|Needed polynomial equation in string type for lagrange polynomials, xTarget argument was missing in the simpson rule form component|
