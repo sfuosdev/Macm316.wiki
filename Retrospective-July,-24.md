@@ -4,7 +4,6 @@
 |[@pisache](https://github.com/pisache)|
 |[@darshea](https://github.com/darshea)|
 |[@shp2018](https://github.com/shp2018)|
-|[@NickC0123](https://github.com/NickC0123)|
 |[@TommyTroll123](https://github.com/TommyTroll123)|
 |[@heyj0jo](https://github.com/heyj0jo)|
 |[@iainchun](https://github.com/iainchun)|
