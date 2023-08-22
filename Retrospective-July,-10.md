@@ -23,14 +23,14 @@
 
 |Name|What went well|What could've done better|
 |--|--|--|
-|Jiin Kim||hosting을 못했다|
-|Hojun Lee|lagrange polynomial form 작업중||
-|Sanghyun Park|Graph Legend 컴포넌트 작업함||
+|Jiin Kim||got delayed on setting up Github page hosting|
+|Hojun Lee|Added lagrange polynomial Form component||
+|Sanghyun Park|Added Graph Legend component||
 |Danbi Kim|||
 |Nicholas Cho|||
-|Tommy Oh|Trapezoidal Form 작업함 Trapezoidal Graph 작업 예정|function-plot 공부중|
+|Tommy Oh|Added Trapezoidal Form component, Working on Trapezoidal Graph component|ramping up on function-plot api documentation|
 |Kathy Cho|||
-|Iain Chun|Simpson Form 작업함||
+|Iain Chun|Added Simpson Form component||
 
 
 ***
