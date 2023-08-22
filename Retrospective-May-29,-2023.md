@@ -23,14 +23,14 @@
 
 |Name|What went well|What could've done better|
 |--|--|--|
-|Jiin Kim|환경설정이 잘 됨||
-|Hojun Lee|midpoint 함수 lib에 추가||
-|Sanghyun Park|text input field 추가 됨|rtl이 처음이었지만 잘 되었다|
-|Danbi Kim|number only field 작업중|환경이 처음|
+|Jiin Kim|Fixed prettier issue and configuration||
+|Hojun Lee|Added midpoint diff calculator to lib folder||
+|Sanghyun Park|Added text input field component|first experience with React Testing Library|
+|Danbi Kim|working on NumberInputField component|first experience with React environment|
 |Nicholas Cho|||
-|Tommy Oh||math.js feature 확인||
-|Kathy Cho|trapezoidal 계산 함수 작업중 |git이 익숙하지 않았음|
-|Iain Chun|graph component 추가|노력은 부족했지만 재능!|
+|Tommy Oh||studying math.js documentation||
+|Kathy Cho|working on trapezoidal calculator|not familiar with Git yet|
+|Iain Chun|Added graph component||
 
 
 ***
