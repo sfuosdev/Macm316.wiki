@@ -27,7 +27,6 @@
 |Hojun Lee|Added lagrange polynomial Form component||
 |Sanghyun Park|Added Graph Legend component||
 |Danbi Kim|||
-|Nicholas Cho|||
 |Tommy Oh|Added Trapezoidal Form component, Working on Trapezoidal Graph component|ramping up on function-plot api documentation|
 |Kathy Cho|||
 |Iain Chun|Added Simpson Form component||
