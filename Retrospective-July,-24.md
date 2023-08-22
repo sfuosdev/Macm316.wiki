@@ -23,14 +23,14 @@
 
 |Name|What went well|What could've done better|
 |--|--|--|
-|Jiin Kim|github pages 호스팅||
-|Hojun Lee|number only field floating number 입력 버그 해결|graph context가 준비되지 않아 테스트에 어려움이 있었다|
-|Sanghyun Park|simpson integration estimation 추가|표기 문제 (3/8 -> 1/3)|
+|Jiin Kim|setup hosting on Github Pages.||
+|Hojun Lee|Fixed a bug that Number Only Field was not able to recognize floating number|graph context had to be provided to finish up graph components but it wasn't|
+|Sanghyun Park|Added simpson integration estimation component|wrong name on Simpson rule components (Simpson 3/8 -> Simpson 1/3)|
 |Danbi Kim|||
 |Nicholas Cho|||
-|Tommy Oh|middle point estimation 제작중, Lagrange graph 테스트 중|prettier로 렌더링 버그 발생|
-|Kathy Cho|middle point diff graph 만듬, simpson graph 제작 중|선을 많이 만듬|
-|Iain Chun|lagrange estimation 작업중|lagrange 근사 전체 식 필요, xTarget을 폼에 추가|
+|Tommy Oh|working on middle point estimation component, working on test code for Lagrange graph component|prettier configuration has an issue|
+|Kathy Cho|Added middle point diff graph component, working on simpson graph component|middle point graph component from the previous iteration has a misleading representation.|
+|Iain Chun|working on lagrange estimation component|Needed polynomial equation in string type for lagrange polynomials, xTarget argument was missing in the simpson rule form component|
 
 
 ***
