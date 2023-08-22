@@ -23,11 +23,11 @@
 
 |Name|What went well|What could've done better|
 |--|--|--|
-|Jiin Kim|menu layout 컴포넌트를 추가했습니다||
-|Hojun Lee|**Organization 로고 추가**, lagrange poly differentiation lib 추가|MACM 316 배경지식|
+|Jiin Kim|Modified menu layouts||
+|Hojun Lee|We now have github organization logo! Added lagrange poly differentiation calculator to lib folder|Need to study math equeations  from MACM 316|
 |Sanghyun Park|||
 |Danbi Kim|||
-|Nicholas Cho||React 개념|
+|Nicholas Cho||Need to study React Context API|
 |Tommy Oh||||
 |Kathy Cho|||
 |Iain Chun|||
@@ -37,7 +37,7 @@
 
 
 |What needs improvement?||
-|Hojun lee|PR을 올리면 DM에 notice 해주는게 좋을 것 같다|
+|Hojun lee|please DM or leave a message on discord when a PR is up|
 
 
 ***
